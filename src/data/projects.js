@@ -1,6 +1,7 @@
 import casaBurguer from '../../assets/casa-burguer2.png'
 import clinicaRayol from '../../assets/clinicaRayol.png'
 import finanly from '../../assets/finanly2.png'
+import pousada from '../../assets/escanto-dos-lençóis'
 
 export const projects = [
   {
@@ -55,6 +56,26 @@ export const projects = [
     repoUrl: 'https://github.com/DevPedro2408/finanly',
     image: finanly,
     previewVariant: 'financeiro',
+  },
+  {
+    id: 'encanto-dos-lencois',
+    name: 'Pousada Encanto dos Lençóis',
+    badge: '',
+    description:
+      'Site profissional para uma pousada em Barreirinhas - MA, com apresentação de acomodações, experiências turísticas, galeria de fotos e consulta de hospedagem integrada ao WhatsApp.',
+    highlights: [
+      'Consulta de check-in e check-out',
+      'Seleção de hóspedes e quartos',
+      'Apresentação de acomodações',
+      'Integração com WhatsApp',
+      'Galeria de imagens',
+      'Informações turísticas',
+    ],
+    technologies: ['React', 'Vite', 'JavaScript', 'CSS puro'],
+    demoUrl: 'https://pousada-encanto-dos-lencois.vercel.app/#inicio',
+    repoUrl: 'https://github.com/DevPedro2408/pousada-encanto-dos-lencois',
+    image: pousada,
+    previewVariant: 'pousada',
   },
   {
     id: 'sistema-mercado-pdv',
