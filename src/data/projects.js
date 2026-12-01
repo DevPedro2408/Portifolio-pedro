@@ -71,7 +71,7 @@ export const projects = [
       'Galeria de imagens',
       'Informações turísticas',
     ],
-    technologies: ['React', 'Vite', 'JavaScript', 'CSS puro'],
+    technologies: ['React', 'Vite', 'JavaScript', 'CSS3'],
     demoUrl: 'https://pousada-encanto-dos-lencois.vercel.app/#inicio',
     repoUrl: 'https://github.com/DevPedro2408/pousada-encanto-dos-lencois',
     image: pousada,
