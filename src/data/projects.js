@@ -1,7 +1,7 @@
 import casaBurguer from '../../assets/casa-burguer2.png'
 import clinicaRayol from '../../assets/clinicaRayol.png'
 import finanly from '../../assets/finanly2.png'
-import pousada from '../../assets/escanto-dos-lençóis'
+import pousada from '../../assets/encanto-dos-lençóis.png'
 
 export const projects = [
   {
